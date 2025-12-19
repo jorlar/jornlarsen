@@ -74,18 +74,18 @@ const logoIconsList = [
 const abilities = [
   {
     imgPath: "/images/seo.png",
-    title: "Foksu på Kvalitet",
-    desc: "Delivering high-quality results while maintaining attention to every detail.",
+    title: "Fokus på Kvalitet",
+    desc: "Leveranser av høy kvalitet samtidig som detaljene bevares.",
   },
   {
     imgPath: "/images/chat.png",
     title: "Gjennomgående kommunikasjon",
-    desc: "Keeping you updated at every step to ensure transparency and clarity.",
+    desc: "Holder deg alltid oppdatert på fremgang for å sikre to-veis kommunikasjon og unngå misforståelser.",
   },
   {
     imgPath: "/images/time.png",
     title: "Leveranse på tiden",
-    desc: "Making sure projects are completed on schedule, with quality & attention to detail.",
+    desc: "Leverer alltid prosjektene etter tidsplanen, med kvalitet og ekstra fokus på detaljene.",
   },
 ];
 
@@ -204,53 +204,18 @@ const expLogos = [
 
 const testimonials = [
   {
-    name: "Esther Howard",
-    mentions: "@estherhoward",
+    name: "Lillian Ranby",
+    mentions: "@satchvaldres",
     review:
-      "I can’t say enough good things about Adrian. He was able to take our complex project requirements and turn them into a seamless, functional website. His problem-solving abilities are outstanding.",
-    imgPath: "/images/client1.png",
-  },
-  {
-    name: "Wade Warren",
-    mentions: "@wadewarren",
-    review:
-      "Working with Adrian was a fantastic experience. He transformed our outdated website into a modern, user-friendly platform. His attention to detail and commitment to quality are unmatched. Highly recommend him for any web dev projects.",
-    imgPath: "/images/client3.png",
-  },
-  {
-    name: "Guy Hawkins",
-    mentions: "@guyhawkins",
-    review:
-      "Collaborating with Adrian was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    imgPath: "/images/client2.png",
-  },
-  {
-    name: "Marvin McKinney",
-    mentions: "@marvinmckinney",
-    review:
-      "Adrian was a pleasure to work with. He turned our outdated website into a fresh, intuitive platform that’s both modern and easy to navigate. Fantastic work overall.",
-    imgPath: "/images/client5.png",
-  },
-  {
-    name: "Floyd Miles",
-    mentions: "@floydmiles",
-    review:
-      "Adrian’s expertise in web development is truly impressive. He delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. He’s a true professional!",
-    imgPath: "/images/client4.png",
-  },
-  {
-    name: "Albert Flores",
-    mentions: "@albertflores",
-    review:
-      "Adrian was a pleasure to work with. He understood our requirements perfectly and delivered a website that exceeded our expectations. His skills in both frontend and backend dev are top-notch.",
-    imgPath: "/images/client6.png",
+      "Vi har benyttet Jørn med utvikling av hjemmesiden vår og noen produktbilder. Vi er svært fornøyd med resultatet og han er alltid raskt tilgjengelig dersom vi ønsker forandringer. Anbefales veldig!",
+    imgPath: "/images/client1.jpg",
   },
 ];
 
 const socialImgs = [
   {
     name: "fb",
-    url: "https://www.facebook.com/",
+    url: "https://www.facebook.com/joern.larsen/",
     imgPath: "/images/fb.png",
   },
   {
@@ -260,7 +225,7 @@ const socialImgs = [
   },
   {
     name: "linkedin",
-    url: "https://www.linkedin.com/",
+    url: "https://www.linkedin.com/in/j%C3%B8rn-erlend-wangensteen-larsen-9633aa20/",
     imgPath: "/images/linkedin.png",
   },
 ];

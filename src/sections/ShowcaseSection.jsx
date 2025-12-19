@@ -44,39 +44,40 @@ const AppShowcase = () => {
   }, []);
 
   return (
-    <div id="work" ref={sectionRef} className="app-showcase">
-      <div className="w-full">
-        <div className="showcaselayout">
-          <div ref={rydeRef} className="first-project-wrapper">
-            <div className="image-wrapper">
-              <img src="/images/project1.png" alt="Ryde App Interface" />
+    <div id='work' ref={sectionRef} className='app-showcase'>
+      <div className='w-full'>
+        <div className='showcaselayout'>
+          <div ref={rydeRef} className='first-project-wrapper'>
+            <div className='image-wrapper'>
+              <img src='/images/satch.png' alt='Ryde App Interface' />
             </div>
-            <div className="text-content">
-              <h2>
-                On-Demand Rides Made Simple with a Powerful, User-Friendly App
-                called Ryde
-              </h2>
-              <p className="text-white-50 md:text-xl">
-                An app built with React Native, Expo, & TailwindCSS for a fast,
-                user-friendly experience.
+            <div className='text-content'>
+              <h2>Valdres Hundesalong - Satch.</h2>
+              <p className='text-white-50 md:text-xl'>
+                Leveranse av webside med Sanity CMS og Trafikkmonitor samt
+                produktbilder og profileringsbilder for Hundesalongen i Valdres.
               </p>
             </div>
           </div>
 
-          <div className="project-list-wrapper overflow-hidden">
-            <div className="project" ref={libraryRef}>
-              <div className="image-wrapper bg-[#FFEFDB]">
+          <div className='project-list-wrapper overflow-hidden'>
+            <div className='project' ref={libraryRef}>
+              <div className='image-wrapper bg-[#FFEFDB]'>
                 <img
-                  src="/images/project2.png"
-                  alt="Library Management Platform"
+                  src='/images/jornlarsen.png'
+                  alt='Library Management Platform'
                 />
               </div>
-              <h2>The Library Management Platform</h2>
+              <h2>Fotolarsen - Fotografwebside med butikk</h2>
+              <p className='text-white-50 md:text-xl'>
+                Leveranse av webside skrevet i React Native med
+                Trafikkmonitorering, SSL og webshop.
+              </p>
             </div>
 
-            <div className="project" ref={ycDirectoryRef}>
-              <div className="image-wrapper bg-[#FFE7EB]">
-                <img src="/images/project3.png" alt="YC Directory App" />
+            <div className='project' ref={ycDirectoryRef}>
+              <div className='image-wrapper bg-[#FFE7EB]'>
+                <img src='/images/project3.png' alt='YC Directory App' />
               </div>
               <h2>YC Directory - A Startup Showcase App</h2>
             </div>
